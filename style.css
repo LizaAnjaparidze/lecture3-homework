@@ -1,0 +1,32 @@
+table {
+    border: solid black ; width: max-content; height: max-content;  border-collapse: collapse; 
+    font-size: medium; font-weight: 200;
+}
+th {
+    border: solid black ; width: 1px;
+}
+td {
+    border: solid black ; width: 1px;
+    color: rgb(159, 18, 18);
+}
+tr {
+    border: solid black ; width: 1px;
+    color: rgb(2, 43, 45);
+}
+.check {
+    color: rgb(4, 79, 4);
+}
+.To_See {
+    border: solid black ; width: 391px; height: 400%;
+    background-color: bisque;
+}
+.What_I_Saw {
+    border: solid black ;  width: 391px; height: 400%;
+    background-color: khaki;
+}
+.box {
+    background-color: rgb(245, 240, 250); width: 391px; height: 200px;
+}
+.heading {
+    color: rgb(215, 138, 6); border: 0ch;
+}
